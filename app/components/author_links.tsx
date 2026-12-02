@@ -41,6 +41,14 @@ const authorData: Record<string, AuthorInfo> = {
 		},
 		profilePicture: 'https://avatars.githubusercontent.com/u/1939757',
 	},
+	jack: {
+		contacts: {
+			website: 'https://jack.bio/',
+			twitter: 'https://x.com/1afond',
+			github: 'https://github.com/jacc',
+		},
+		profilePicture: 'https://avatars.githubusercontent.com/u/6956351',
+	},
 };
 
 export type Authors = keyof typeof authorData;
