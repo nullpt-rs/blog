@@ -10,6 +10,8 @@ import { TableOfContents } from "~/components/table_of_contents";
 import "~/codeblocks.css";
 import { AuthorLinks } from "~/components/author_links";
 import { lazy } from "react";
+import AmcSeatGrid from "~/components/amc/seat_grid";
+import AmcShowtimeEasterEgg from "~/components/amc/showtime_easter_egg";
 
 export const meta: Route.MetaFunction = ({ loaderData }) => {
   if (!loaderData)
@@ -99,6 +101,8 @@ const MDX_COMPONENTS = {
   ),
   WebGLFingerprint: lazy(() => import('~/components/webgl_fingerprint')),
   OldPost: lazy(() => import('~/components/old_post')),
+  AmcSeatGrid,
+  AmcShowtimeEasterEgg,
   img: (props: any) => (
     <figure className="flex flex-col items-center">
       <img
