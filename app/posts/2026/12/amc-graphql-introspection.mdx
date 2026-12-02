@@ -6,15 +6,15 @@ name: "Please Turn Off Your GraphQL Introspection Before the Movie Begins"
 excerpt: "How an open GraphQL schema and zero bot checks at cart time let me (theoretically) race everyone else for the best IMAX 70mm seats to The Odyssey at AMC Lincoln Square."
 keywords: graphql,graphql-introspection,api,reverse-engineering,cloudflare-turnstile,ticket-bots,amc
 ---
-<div className="not-prose mt-4 rounded-md border border-neutral-700 bg-neutral-900 p-3">
+# Preamble
+
+<div className="not-prose my-6 rounded-md border border-neutral-700 bg-neutral-900 p-3">
   <small className="text-neutral-300">
     At no point did I use the method below for financial gain. No tickets were purchased as a result of this research, and I don't condone this behavior. This post should not be used as a blueprint, because AMC will straight up ban you and cancel your tickets.
   </small>
 </div>
 
-# Preamble
-
-Back in July, when <TheOdyssey /> was coming to IMAX 70mm, the best seats for the first showings at most theaters sold out on AMC's website within minutes. Not long after, they were back up on eBay for hundreds of dollars. Only a handful of theaters in the world (41 total!) have an IMAX 70mm projector, so every single seat for sale is being contested by thousands of people.
+Back in July, when *The Odyssey* was coming to IMAX 70mm, the best seats for the first showings at most theaters sold out on AMC's website within minutes. Not long after, they were back up on eBay for hundreds of dollars. Only a handful of theaters in the world (41 total!) have an IMAX 70mm projector, so every single seat for sale is being contested by thousands of people.
 
 I have a long, long history of botting everything I can get my hands on: sneakers, [two-letter license plates](https://jack.bio/blog/licenseplate), and [Waffle House](https://jack.bio/blog/wafflehouse)... so naturally, whenever something drops in limited supply, my first instinct is to understand how the site decides who gets one. My second is to see whether a machine can get there before every human clicking through it.
 
@@ -212,7 +212,7 @@ After this discovery, the hypothetical end-to-end flow was very simple:
 3. ???
 4. Profit.
 
-I quickly threw together a proof-of-concept bot when AMC announced new dates for <TheOdyssey /> in the 70mm theater at Lincoln Square, aaaaaaaaaaaaand almost immediately got slammed by AMC's rate limiter.
+I quickly threw together a proof-of-concept bot when AMC announced new dates for *The Odyssey* in the 70mm theater at Lincoln Square, aaaaaaaaaaaaand almost immediately got slammed by AMC's rate limiter.
 
 ## Your Rate Limits Mean Nothing to Me
 
@@ -258,7 +258,7 @@ Somewhere between July and now, AMC rebuilt their entire site with Next.js and m
 
 As fun as this was to play around with, locking it down was definitely the right call. A ticketing API probably shouldn't hand its inventory to whoever asks nicely with the correct fingerprint, and hopefully this levels the playing field for the next round of IMAX 70mm tickets that go live.
 
-And no, I didn't end up using this to get a seat. The funniest part is that I don't actually live anywhere near an IMAX 70mm theater, so none of this was going to get me a ticket. I was doing it purely for the love of the <del>game</del> cinema. I went the normal-person route: I bought a ticket online and smuggled an entire breakfast sandwich into the theater to watch <TheOdyssey />.
+And no, I didn't end up using this to get a seat. The funniest part is that I don't actually live anywhere near an IMAX 70mm theater, so none of this was going to get me a ticket. I was doing it purely for the love of the <del>game</del> cinema. I went the normal-person route: I bought a ticket online and smuggled an entire breakfast sandwich into the theater to watch *The Odyssey*.
 
 <div className="not-prose my-6 flex flex-col items-center gap-3">
   <img
@@ -279,6 +279,6 @@ They're not wrong. I spent weeks watching every seat at Lincoln Square and never
 
 <i>
   <small>
-    Thanks to [Kai](https://x.com/mcmgoodall), Mark, and the rest of Creamcheese Babgel for proofreading & feedback. And thank you, reader, for making it all the way to the end (and past a breakfast sandwich)! \<3
+    Thanks to [veritas](/author/veritas) for letting me post this on nullpt.rs, and to [Kai](https://x.com/mcmgoodall), Mark, and the rest of Creamcheese Babgel for proofreading & feedback. And thank you, reader, for making it all the way to the end (and past a breakfast sandwich)! \<3
   </small>
 </i>

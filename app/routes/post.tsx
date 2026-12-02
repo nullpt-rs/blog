@@ -12,7 +12,6 @@ import { AuthorLinks } from "~/components/author_links";
 import { lazy } from "react";
 import AmcSeatGrid from "~/components/amc/seat_grid";
 import AmcShowtimeEasterEgg from "~/components/amc/showtime_easter_egg";
-import TheOdyssey from "~/components/amc/the_odyssey";
 
 export const meta: Route.MetaFunction = ({ loaderData }) => {
   if (!loaderData)
@@ -104,7 +103,6 @@ const MDX_COMPONENTS = {
   OldPost: lazy(() => import('~/components/old_post')),
   AmcSeatGrid,
   AmcShowtimeEasterEgg,
-  TheOdyssey,
   img: (props: any) => (
     <figure className="flex flex-col items-center">
       <img

@@ -47,7 +47,7 @@ const authorData: Record<string, AuthorInfo> = {
 			twitter: 'https://x.com/1afond',
 			github: 'https://github.com/jacc',
 		},
-		profilePicture: 'https://avatars.githubusercontent.com/u/6956351',
+		profilePicture: '/authors/jack.jpg',
 	},
 };
 
